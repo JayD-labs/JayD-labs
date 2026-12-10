@@ -1,98 +1,27 @@
-# Hey there, I'm Justin-Daniel! 👋
+# Hi, I'm Justin-Daniel 👋
 
-### 💻 Aspiring Developer | 🐍 Python Enthusiast | 🐧 Linux & Automation
+**DevOps Engineering · Linux · CI/CD · Self-hosting**
 
-I'm a self-taught IT enthusiast from Germany 🇩🇪 with a passion for programming, Linux systems, automation and artificial intelligence.
+I'm working toward my first role in DevOps. In my own projects, I build and run small systems and document how to test, deploy and recover them.
 
-I enjoy exploring new technologies, building practical solutions and understanding how things work behind the scenes.
+[Portfolio](https://jd-schuldt.de/) · [Learning roadmap](https://github.com/JayD-labs/jd-portfolio/blob/main/docs/roadmap.md) · [Email](mailto:kontakt@jd-schuldt.de)
 
-Currently, I'm expanding my programming knowledge, working on personal projects and preparing for my professional journey into IT.
+## Projects you can verify
 
-**My philosophy:** Learn by doing. Build, break, understand, improve. 🚀
+### [JD Engineering Portfolio](https://github.com/JayD-labs/jd-portfolio)
+An Astro and TypeScript site deployed to GitHub Pages. GitHub Actions runs linting, type checks, browser and accessibility tests, and Lighthouse before deploying the build.  
+[Successful production run](https://github.com/JayD-labs/jd-portfolio/actions/runs/47678623402) · [Deployment and rollback guide](https://github.com/JayD-labs/jd-portfolio/blob/main/docs/deployment.md)
 
----
+### [RPSLS Battle Arena](https://github.com/JayD-labs/rpsls-battle-arena)
+A static JavaScript game with automated tests and a Pages release pipeline. Saves stay in the browser and can be exported as JSON. No account or backend.  
+[Play the arena](https://rpsls.jd-schuldt.de/) · [CI run](https://github.com/JayD-labs/rpsls-battle-arena/actions/runs/48501941358) · [Pages deployment](https://github.com/JayD-labs/rpsls-battle-arena/actions/runs/48501941410)
 
-## 🛠️ Tech Stack & Skills
+### [Vaultwarden homelab](https://github.com/JayD-labs/vaultwarden)
+A Raspberry Pi project for learning how to run a private service with Docker Compose, Caddy and WireGuard. The public repo contains configuration examples and documentation, not production data.
 
-**💻 Programming & Web**
-- Python — Fundamentals
-- HTML & CSS
-- Bash — Basics
+## What I'm working on
 
-**🐧 Systems & Infrastructure**
-- Linux / Debian
-- Docker — Basics
-- Raspberry Pi & Self-Hosting
-- Git & GitHub
-- Visual Studio Code
+- **Hands-on:** Linux, Git/GitHub, Docker Compose, CI/CD in personal projects and backups with restic.
+- **Learning next:** infrastructure as code, cloud IAM, Kubernetes and observability in small labs.
 
-**🔐 Areas of Interest**
-- Backend Development
-- IT Infrastructure & Networking
-- Automation & AI
-- Cybersecurity
-- Open Source & Self-Hosting
-
----
-
-## 🚀 Featured Projects
-
-### 🐸 Axiom — Personal AI Assistant
-
-My personal AI assistant project, focused on combining artificial intelligence with practical automation and everyday productivity.
-
-The goal is to develop a modular, privacy-conscious assistant that can interact with tools, manage information and support different workflows.
-
-**Focus:** AI · Automation · Integrations · Privacy · Modular Architecture
-
-### 🌐 JD Portfolio
-
-My personal developer website, built to showcase my projects, learning progress and technical skills.
-
-**Technologies:** HTML · CSS · GitHub Pages
-
-🔗 [Visit my Portfolio](https://jd-schuldt.de)
-
-### 💾 JD Backup System
-
-A personal backup project designed to explore reliable data protection and automated backups in Linux environments.
-
-**Technologies:** Linux · Bash · Restic
-
----
-
-## 📚 Currently Learning
-
-I'm continuously improving my knowledge through hands-on projects, documentation and online courses.
-
-- 🐍 Python — Beyond the Fundamentals
-- ⚡ FastAPI & REST APIs
-- 🗄️ SQL & SQLite
-- 🏗️ Backend Development & Software Architecture
-- 🔐 IT Security Fundamentals
-
-I believe that understanding the fundamentals is more important than simply collecting technologies.
-
----
-
-## 🎯 My Goals
-
-My long-term goal is to build a professional career in IT, combining software development, infrastructure and automation.
-
-I want to create useful software, understand complex systems and continuously improve my technical skills.
-
-**One project at a time. One step forward every day.**
-
----
-
-## 📬 Let's Connect!
-
-I'm always happy to connect with other developers, tech enthusiasts and people who share a passion for technology.
-
-- 🌐 **Portfolio:** [jd-schuldt.de](https://jd-schuldt.de)
-- 💻 **GitHub:** [JayD-labs](https://github.com/JayD-labs)
-- 📧 **Email:** [kontakt@jd-schuldt.de](mailto:kontakt@jd-schuldt.de)
-
----
-
-*Curiosity drives learning. Practice builds experience. Persistence creates progress.* 🐸
+I also build [Axiom Web 🐸](https://github.com/JayD-labs/axiom-web), a setup guide for a modular personal assistant.
